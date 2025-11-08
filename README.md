@@ -22,7 +22,7 @@ Este projeto demonstra a aplicação de técnicas de ciência de dados e intelig
 1. Clone o repositório:
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/mthsdamorim/cbf-academy-hands-on-project.git
 cd cbf-academy-hands-on-project
 ```
 

@@ -1,6 +1,6 @@
 [project]
 name = "cbf-academy-hands-on-project"
-version = "0.1.0"
+version = "0.1.1"
 description = ""
 authors = [
     {name = "Matheus de Amorim",email = "matheusdeamorim@protonmail.com"}
